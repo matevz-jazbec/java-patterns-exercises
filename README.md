@@ -1,52 +1,21 @@
 # Java Pattern Printing Exercises
 
-A set of beginner-friendly Java console exercises that draw simple console patterns using loops. These are study exercises from university coursework. Solutions implemented by me as part of coursework.
+Five university exercises on nested loops and console output in Java. Each folder includes the source code and an example of the pattern it prints.
 
-## Purpose
+| Example output | How the pattern works | Source |
+| --- | --- | --- |
+| [Sandglass](sandglass/README.md) | Rows of stars narrow to the middle and widen again. | [Sandglass.java](sandglass/Sandglass.java) |
+| [Window](window/README.md) | Stars form a rectangular frame with a vertical bar down the middle. | [Window.java](window/Window.java) |
+| [Number square](number-square/README.md) | Each cell shows the smaller of its row and column numbers. | [NumberSquare.java](number-square/NumberSquare.java) |
+| [Labeled pattern](labeled-pattern/README.md) | A labeled `continue` skips to the next row at the main diagonal. | [LabeledPattern.java](labeled-pattern/LabeledPattern.java) |
+| [Chessboard](chessboard/README.md) | Two solutions draw the same board using different checks for alternating squares. | [Chessboard1.java](chessboard/Chessboard1.java) · [Chessboard2.java](chessboard/Chessboard2.java) |
 
-This repository is intended for **learning and practice**. Each exercise folder contains a short README with the original assignment. **Read the assignment first and try to solve it yourself**, then compare your approach with the provided Java solution. 
+## Run
 
-**What you'll practice**
-- Nested `for` loops and iteration order
-- Working with row/column indices
-- Diagonals in grids (`i == j`, `i + j == n - 1`)
-- Parameterizing size with `n`
-- Clean console output
-
----
-
-## Exercises (overview)
-
-- **Sandglass** — symmetric hourglass of `*` with spaces elsewhere.  
-  *Solution:* `sandglass/Sandglass.java` · [README](sandglass/README.md)
-
-- **Window** — rectangle with full border and a vertical bar in the center.  
-  *Solution:* `window/Window.java` · [README](window/README.md)
-
-- **Number Square** — `n × n` grid of numbers that increase from edges (uses `Math.min(row+1, col+1)`).  
-  *Solution:* `number-square/NumberSquare.java` · [README](number-square/README.md)
-
-- **Labeled Pattern (code-to-output)** — read the given code, predict the output; shows a labeled `continue` and diagonal skip.  
-  *Solution:* `labeled-pattern/LabeledPattern.java` · [README](labeled-pattern/README.md)
-
-- **Chessboard** — prints an `n × n` chessboard, where each square is 2×2 characters.  
-  *Solutions:* `chessboard/Chessboard1.java`, `chessboard/Chessboard2.java` · [README](chessboard/README.md)
-
----
-
-## Quick start
-
-Make sure you have Java installed (Java 17 or newer).  
-Compile and run each exercise from its folder:
+With JDK 17 or later, run any example from the repository root using its source file path.
 
 ```bash
-# Example: Sandglass
-cd sandglass
-javac Sandglass.java
-java Sandglass
+java sandglass/Sandglass.java
 ```
 
-## Notes
-
-- Each folder README contains the expected output and other notes.
-- Each exercise is independent and does not use Java packages, so you can compile and run it directly from its folder.
+Each example sets the pattern size in `main`.

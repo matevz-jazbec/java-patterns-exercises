@@ -1,30 +1,9 @@
-# Labeled Pattern: Code-to-Output Exercise
+# Labeled Pattern
 
-The code is provided in the file: LabeledPattern.java. Your task is to read the code and predict what it prints for a given `n`, then run it to confirm your reasoning.
+The task was to predict the output of [LabeledPattern.java](LabeledPattern.java) for `n = 7`. At the main diagonal, `continue rowLoop` starts the next row. The first row is blank because it reaches the diagonal immediately.
 
-This exercise demonstrates a labeled loop and a diagonal skip: printing happens only to the left of the main diagonal; when the diagonal is reached, the program immediately moves to the next row.
+```text
 
-Concepts practiced: reading code to infer behavior, labeled `continue`, nested loops, diagonal logic, parity, console output.
-
----
-
-## What to do
-
-1) Open `LabeledPattern.java` and carefully read the nested loops.  
-2) For a tiny size (e.g., `n = 3`), hand-trace the loops and write down what would be printed on each row.  
-3) Predict the output for `n = 7`.  
-4) Run the program and compare your prediction with the actual output.  
-5) In your own words, explain why the first printed line is empty and how the alternating characters are chosen.
-
----
-
-## (Optional) Spoiler — sample output for `n = 7`
-
-<details>
-<summary>Show output (click to expand)</summary>
-
-```
- 
 1
 *2
 3*3
@@ -32,18 +11,9 @@ Concepts practiced: reading code to infer behavior, labeled `continue`, nested l
 5*5*5
 *6*6*6
 ```
-</details>
 
----
-
-## How to compile and run
-
-From the `labeled-pattern` directory:
+Run from the repository root with JDK 17 or later.
 
 ```bash
-javac LabeledPattern.java
-java LabeledPattern
+java labeled-pattern/LabeledPattern.java
 ```
-
-In this implementation, the value of `n` may be fixed inside the code (e.g., `labeledPattern(7)`).  
-If you prefer, adjust `main` to read `n` from command-line arguments and run as `java LabeledPattern <n>`.

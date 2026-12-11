@@ -1,48 +1,19 @@
 # Sandglass
 
-This program draws a symmetric sandglass (hourglass) pattern of size `n × n`.
-The filled area is shown with `*`, and empty spaces are printed as **spaces** for a cleaner look.
+[Sandglass.java](Sandglass.java) prints a 7 × 7 hourglass. Each row loses two stars until only one remains, then the rows widen again.
 
-The solution is provided in the file: Sandglass.java.  
-Open it to see the Java implementation of the pattern.
-
-Concepts practiced: nested loops, symmetry, working with indices, console output formatting.
-
----
-
-## Task
-
-Implement a method `drawSandglass(int n)` that prints a sandglass.
-
-- For odd `n` the figure is perfectly symmetric.
-- Even `n` is also accepted but produces a “double middle” row.
-- When `n <= 0`, nothing should be printed.
-
----
-
-## Example output
-
-For `n = 7`:
-
-```
+```text
 *******
- ***** 
-  ***  
-   *   
-  ***  
- ***** 
+ *****
+  ***
+   *
+  ***
+ *****
 *******
 ```
 
-> Note: If your viewer collapses spaces, temporarily replace spaces with a visible character (e.g., `·`) to inspect alignment.
-
----
-
-## How to compile and run
-
-From the `sandglass` directory:
+Run from the repository root with JDK 17 or later.
 
 ```bash
-javac Sandglass.java
-java Sandglass
+java sandglass/Sandglass.java
 ```

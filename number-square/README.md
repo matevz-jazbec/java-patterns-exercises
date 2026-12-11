@@ -1,29 +1,8 @@
 # Number Square
 
-The solution is provided in the file: NumberSquare.java.  
-Open it to see the Java implementation of the pattern.
+[NumberSquare.java](NumberSquare.java) prints a 7 × 7 grid. Row and column numbers start at 1. In row 3, for example, the values rise to 3 and then stay there.
 
-This program prints an `n × n` square of numbers where each cell shows how far it is from the top/left edge,
-producing a clear diagonal step pattern.
-
-Concepts practiced: nested loops, 0-based vs 1-based indexing, `Math.min`, console output formatting.
-
----
-
-## Task
-
-Implement a method `numberSquare(int n)` that prints the following pattern:
-- Values increase from left to right and from top to bottom.
-- At each position `(row, col)`, print `min(row + 1, col + 1)`.
-- When `n <= 0`, nothing should be printed (or print a short message).
-
----
-
-## Example output
-
-For `n = 7`:
-
-```
+```text
 1111111
 1222222
 1233333
@@ -33,16 +12,8 @@ For `n = 7`:
 1234567
 ```
 
----
-
-## How to compile and run
-
-From the `number-square` directory:
+Run from the repository root with JDK 17 or later.
 
 ```bash
-javac NumberSquare.java
-java NumberSquare
+java number-square/NumberSquare.java
 ```
-
-In this implementation, the value of `n` may be fixed inside the code (e.g., `numberSquare(7)`).  
-If you prefer, adjust `main` to read `n` from command-line arguments and run as `java NumberSquare <n>`.
