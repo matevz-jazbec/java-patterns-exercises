@@ -1,6 +1,6 @@
 # Java Pattern Exercises
 
-This repository contains five independent Java exercises on using nested loops to create text patterns (Chessboard, Labeled Pattern, Number Square, Sandglass, Window). They show how each cell’s position determines what appears in the grid.
+This repository contains five independent Java exercises on using nested loops to create text patterns. They show how each cell’s position determines what appears in the grid.
 
 ## Exercises
 
@@ -12,7 +12,7 @@ This repository contains five independent Java exercises on using nested loops t
 | [Sandglass](sandglass/README.md) | Draw an hourglass with stars (`*`). | [Sandglass.java](sandglass/Sandglass.java) |
 | [Window](window/README.md) | Draw a rectangular frame with a vertical bar down the center. | [Window.java](window/Window.java) |
 
-Each exercise page explains the assignment and includes the expected output. I also included my Java solution and a short explanation of how it works.
+Each exercise includes the assignment and the expected output. I also included my Java solution and a short explanation of how it works.
 
 ## Prerequisites
 
