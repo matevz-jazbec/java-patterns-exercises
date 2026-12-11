@@ -2,7 +2,10 @@
 
 ## Assignment
 
-Print an `n × n` square of numbers. Start numbering rows and columns at 1. At each position, print whichever number is smaller. Print nothing for zero or a negative size.
+Implement `numberSquare(int n)` to print an `n × n` square of numbers.
+
+- Number the rows and columns from 1. At each position, print the smaller of its row number and column number.
+- For zero or a negative size, print nothing or show a short message.
 
 ## Example output
 

@@ -2,7 +2,11 @@
 
 ## Assignment
 
-Read the given program in [LabeledPattern.java](LabeledPattern.java) and predict what it prints for `n = 7`. Try tracing the first few rows by hand before running it. Explain why the first line is blank and how the program chooses between a star and a number.
+Read the given program in [LabeledPattern.java](LabeledPattern.java) and work out what it prints.
+
+1. Start with a small size such as `n = 3`. Trace the loops by hand and write down what each row prints.
+2. Predict the output for `n = 7`. Run the program and compare the actual output with your prediction.
+3. Explain why the first line is blank and how the program chooses between a star and a number.
 
 ## Example output
 

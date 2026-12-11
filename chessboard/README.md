@@ -2,7 +2,11 @@
 
 ## Assignment
 
-Draw an `n × n` chessboard for a positive `n`. Represent each square with a `2 × 2` block of characters. Use stars for filled squares and spaces for empty squares. Alternate filled and empty squares across each row and down each column.
+Implement `drawChessboard(int n)` to print an `n × n` chessboard for any positive integer `n`.
+
+- Represent each square with a `2 × 2` block of characters.
+- Use stars for filled squares and spaces for empty squares. Alternate them across each row and down each column.
+- Use `System.out.print(...)` to keep characters on the same line and `System.out.println()` to end each output row.
 
 ## Example output
 

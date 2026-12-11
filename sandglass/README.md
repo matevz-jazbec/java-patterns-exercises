@@ -2,7 +2,11 @@
 
 ## Assignment
 
-Write a method that draws an hourglass of stars in an `n × n` grid. Start with a full row, make each row narrower toward the middle, and widen the rows again toward the bottom. Use spaces outside the hourglass. An odd size has one narrowest row. An even size has two. Print nothing for zero or a negative size.
+Implement `drawSandglass(int n)` to draw an hourglass of stars in an `n × n` grid.
+
+- Start with a full row, narrow the rows toward the middle, and widen them again toward the bottom. Use spaces outside the hourglass.
+- An odd size has one narrowest row. An even size has two.
+- For zero or a negative size, print nothing.
 
 ## Example output
 
