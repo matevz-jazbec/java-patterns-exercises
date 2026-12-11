@@ -4,11 +4,50 @@ This repository contains five independent Java exercises on using basic nested l
 
 ## Exercises
 
-- [Chessboard](chessboard/README.md) - Draw a board with alternating filled and empty squares. ([Chessboard1.java](chessboard/Chessboard1.java), [Chessboard2.java](chessboard/Chessboard2.java))
-- [Labeled Pattern](labeled-pattern/README.md) - Trace the loops and predict what the program prints. ([LabeledPattern.java](labeled-pattern/LabeledPattern.java))
-- [Number Square](number-square/README.md) - Draw a square pattern using numbers. ([NumberSquare.java](number-square/NumberSquare.java))
-- [Sandglass](sandglass/README.md) - Draw an hourglass with stars (`*`). ([Sandglass.java](sandglass/Sandglass.java))
-- [Window](window/README.md) - Draw a rectangular frame with a vertical bar down the center. ([Window.java](window/Window.java))
+<table>
+  <thead>
+    <tr>
+      <th>Exercise</th>
+      <th>Assignment</th>
+      <th>Java source</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="chessboard/README.md">Chessboard</a></td>
+      <td>Draw a board with alternating filled and empty squares.</td>
+      <td><a href="chessboard/Chessboard1.java">Chessboard1.java</a> · <a href="chessboard/Chessboard2.java">Chessboard2.java</a></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td><a href="labeled-pattern/README.md">Labeled Pattern</a></td>
+      <td>Trace the loops and predict what the program prints.</td>
+      <td><a href="labeled-pattern/LabeledPattern.java">LabeledPattern.java</a></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td><a href="number-square/README.md">Number Square</a></td>
+      <td>Draw a square pattern using numbers.</td>
+      <td><a href="number-square/NumberSquare.java">NumberSquare.java</a></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td><a href="sandglass/README.md">Sandglass</a></td>
+      <td>Draw an hourglass with stars (<code>*</code>).</td>
+      <td><a href="sandglass/Sandglass.java">Sandglass.java</a></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td><a href="window/README.md">Window</a></td>
+      <td>Draw a rectangular frame with a vertical bar down the center.</td>
+      <td><a href="window/Window.java">Window.java</a></td>
+    </tr>
+  </tbody>
+</table>
 
 Each exercise includes the assignment and the expected output. I also included my Java solution and a short explanation of how it works.
 
