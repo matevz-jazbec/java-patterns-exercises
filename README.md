@@ -1,30 +1,35 @@
-# Java Pattern Printing Exercises
+# Java Pattern Exercises
 
-Five university exercises on nested loops and console output in Java. Each folder includes the source code and an example of the pattern it prints.
+Sandglass, Window, Number Square, Labeled Pattern, and Chessboard are five independent Java exercises on nested loops and text patterns. Four exercises ask you to produce a pattern. In Labeled Pattern, the task is to predict the output of a given program.
 
-| Example output | How the pattern works | Source |
+## Exercises
+
+| Exercise | What the assignment asks you to do | Java source |
 | --- | --- | --- |
-| [Sandglass](sandglass/README.md) | Rows of stars narrow to the middle and widen again. | [Sandglass.java](sandglass/Sandglass.java) |
-| [Window](window/README.md) | Stars form a rectangular frame with a vertical bar down the middle. | [Window.java](window/Window.java) |
-| [Number square](number-square/README.md) | Each cell shows the smaller of its row and column numbers. | [NumberSquare.java](number-square/NumberSquare.java) |
-| [Labeled pattern](labeled-pattern/README.md) | A labeled `continue` skips to the next row at the main diagonal. | [LabeledPattern.java](labeled-pattern/LabeledPattern.java) |
-| [Chessboard](chessboard/README.md) | Two solutions draw the same board using different checks for alternating squares. | [Chessboard1.java](chessboard/Chessboard1.java) · [Chessboard2.java](chessboard/Chessboard2.java) |
+| [Sandglass](sandglass/README.md) | Draw an hourglass whose rows narrow toward the middle and widen again. | [Sandglass.java](sandglass/Sandglass.java) |
+| [Window](window/README.md) | Draw a rectangular frame with a vertical bar down the center. | [Window.java](window/Window.java) |
+| [Number Square](number-square/README.md) | Fill a square grid with numbers using each cell’s row and column. | [NumberSquare.java](number-square/NumberSquare.java) |
+| [Labeled Pattern](labeled-pattern/README.md) | Trace the loops and predict what the program prints. | [LabeledPattern.java](labeled-pattern/LabeledPattern.java) |
+| [Chessboard](chessboard/README.md) | Draw a board with alternating filled and empty squares. | [Chessboard1.java](chessboard/Chessboard1.java) · [Chessboard2.java](chessboard/Chessboard2.java) |
 
-## Getting started
+Each exercise page explains the assignment, shows how my solution works, and includes the expected output.
 
-You’ll need the [Java Development Kit (JDK)](https://adoptium.net/temurin/releases/), version 17 or later.
+## Prerequisites
 
-1. [Download ZIP](https://github.com/matevz-jazbec/java-patterns-exercises/archive/refs/heads/main.zip) and extract it.
-2. Open a terminal in the folder containing `sandglass` and `chessboard`. In VS Code, choose **File → Open Folder**, select that folder, then choose **Terminal → New Terminal**.
+Java Development Kit (JDK) 8 or later.
 
-## Run a pattern
+## Download the project
 
-To print an hourglass made of stars, run:
+On GitHub, click Code → Download ZIP and extract the ZIP file.
+
+## Try it out
+
+To try Sandglass, open a terminal in the extracted project folder and run the following commands.
 
 ```bash
-java sandglass/Sandglass.java
+cd sandglass
+javac Sandglass.java
+java Sandglass
 ```
 
-For another pattern, click its name in the **Example output** column above. Run the command shown there in the same terminal.
-
-Each example sets the pattern size in `main`.
+To try a different exercise, open its page in the table and follow the commands there. Start each set of commands from the extracted project folder.

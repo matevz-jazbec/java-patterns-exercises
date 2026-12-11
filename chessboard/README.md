@@ -1,6 +1,16 @@
 # Chessboard
 
-Both programs print a 4 × 4 board with two characters per square in each direction. [Chessboard1.java](Chessboard1.java) checks whether the row and column are both odd or both even. [Chessboard2.java](Chessboard2.java) checks whether their sum is even.
+## Assignment
+
+Draw an `n × n` chessboard for a positive `n`. Represent each square with a `2 × 2` block of characters. Use stars for filled squares and spaces for empty squares. Alternate filled and empty squares across each row and down each column.
+
+## My solution
+
+[Chessboard1.java](Chessboard1.java) fills a square when its row and column are both odd or both even. [Chessboard2.java](Chessboard2.java) fills it when the sum of the row and column is even. The two checks identify the same squares. Both programs print each board row twice to give the squares their height.
+
+### Example output
+
+Both solutions produce this output for `n = 4`.
 
 ```text
 **  **
@@ -13,9 +23,13 @@ Both programs print a 4 × 4 board with two characters per square in each direct
   **  **
 ```
 
-Run from the repository root with JDK 17 or later.
+## Try it out
+
+Open a terminal in the extracted project folder and run the following commands.
 
 ```bash
-java chessboard/Chessboard1.java
-java chessboard/Chessboard2.java
+cd chessboard
+javac Chessboard1.java Chessboard2.java
+java Chessboard1
+java Chessboard2
 ```

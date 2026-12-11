@@ -1,6 +1,15 @@
 # Labeled Pattern
 
-The task was to predict the output of [LabeledPattern.java](LabeledPattern.java) for `n = 7`. At the main diagonal, `continue rowLoop` starts the next row. The first row is blank because it reaches the diagonal immediately.
+## Assignment
+
+Read the given program in [LabeledPattern.java](LabeledPattern.java) and predict what it prints for `n = 7`. Try tracing the first few rows by hand before running it. Explain why the first line is blank and how the program chooses between a star and a number.
+
+## My solution
+
+When the row and column numbers match, `continue rowLoop` ends the current row and starts the next one. This happens immediately in the first row, so it prints a blank line. Before reaching the diagonal, the program prints the row number if one index is odd and the other is even. Otherwise, it prints a star.
+
+<details>
+<summary>Show the expected output for n = 7</summary>
 
 ```text
 
@@ -12,8 +21,14 @@ The task was to predict the output of [LabeledPattern.java](LabeledPattern.java)
 *6*6*6
 ```
 
-Run from the repository root with JDK 17 or later.
+</details>
+
+## Try it out
+
+Open a terminal in the extracted project folder and run the following commands.
 
 ```bash
-java labeled-pattern/LabeledPattern.java
+cd labeled-pattern
+javac LabeledPattern.java
+java LabeledPattern
 ```
