@@ -4,13 +4,11 @@ This repository contains five independent Java exercises on using basic nested l
 
 ## Exercises
 
-| Exercise | Assignment | Java source |
-| --- | --- | --- |
-| [Chessboard](chessboard/README.md) | Draw a board with alternating filled and empty squares. | [Chessboard1.java](chessboard/Chessboard1.java) · [Chessboard2.java](chessboard/Chessboard2.java) |
-| [Labeled Pattern](labeled-pattern/README.md) | Trace the loops and predict what the program prints. | [LabeledPattern.java](labeled-pattern/LabeledPattern.java) |
-| [Number Square](number-square/README.md) | Draw a square pattern using numbers. | [NumberSquare.java](number-square/NumberSquare.java) |
-| [Sandglass](sandglass/README.md) | Draw an hourglass with stars (`*`). | [Sandglass.java](sandglass/Sandglass.java) |
-| [Window](window/README.md) | Draw a rectangular frame with a vertical bar down the center. | [Window.java](window/Window.java) |
+- [Chessboard](chessboard/README.md) - Draw a board with alternating filled and empty squares. ([Chessboard1.java](chessboard/Chessboard1.java), [Chessboard2.java](chessboard/Chessboard2.java))
+- [Labeled Pattern](labeled-pattern/README.md) - Trace the loops and predict what the program prints. ([LabeledPattern.java](labeled-pattern/LabeledPattern.java))
+- [Number Square](number-square/README.md) - Draw a square pattern using numbers. ([NumberSquare.java](number-square/NumberSquare.java))
+- [Sandglass](sandglass/README.md) - Draw an hourglass with stars (`*`). ([Sandglass.java](sandglass/Sandglass.java))
+- [Window](window/README.md) - Draw a rectangular frame with a vertical bar down the center. ([Window.java](window/Window.java))
 
 Each exercise includes the assignment and the expected output. I also included my Java solution and a short explanation of how it works.
 
