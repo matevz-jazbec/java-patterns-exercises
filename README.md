@@ -1,6 +1,6 @@
 # Java Pattern Exercises
 
-This repository contains five independent Java exercises on using nested loops to create text patterns. They show how each cell’s position determines what appears in the grid.
+This repository contains five independent Java exercises on using basic nested loops to create text patterns. They show how each cell’s position determines what appears in the grid.
 
 ## Exercises
 
